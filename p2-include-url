@@ -10,7 +10,7 @@ fi
 ########################################################################
 
 
-# v 2026-12-06
+# v 2026-12-26
 
 # pull updates
 #   cd ~/git/RPi-PXE-Server/ && git pull --no-rebase && cd - || git diff;
@@ -94,13 +94,13 @@ BLACKARCH_X64_URL=https://ftp.halifax.rwth-aachen.de/blackarch/iso/blackarch-lin
 
 
 BUNSEN_X64=bunsen-x64
-BUNSEN_X64_URL=https://ddl.bunsenlabs.org/ddl/carbon-1-260211-amd64.hybrid.iso
+BUNSEN_X64_URL=https://ddl.bunsenlabs.org/ddl/carbon-2-261216-amd64.hybrid.iso
 BUNSEN_X64_SUM=https://ddl.bunsenlabs.org/ddl/release.sha256.txt
 BUNSEN_X64_SUM_TYPE=sha256
 
 
 CLONEZILLA_X64=clonezilla-x64
-CLONEZILLA_X64_URL=https://downloads.sourceforge.net/project/clonezilla/clonezilla_live_stable/3.3.5-3/clonezilla-live-3.3.5-3-amd64.iso
+CLONEZILLA_X64_URL=https://downloads.sourceforge.net/project/clonezilla/clonezilla_live_stable/3.3.5-12/clonezilla-live-3.3.5-12-amd64.iso
 
 CLONEZILLA_X86=clonezilla-x86
 CLONEZILLA_X86_URL=https://downloads.sourceforge.net/project/clonezilla/clonezilla_live_stable//3.2.0-5/clonezilla-live-3.2.0-5-i686.iso
@@ -148,8 +148,8 @@ DEVUAN_X86_SUM_TYPE=sha256
 
 
 DRAGONOS_X64=dragonos-x64
-DRAGONOS_X64_URL=https://downloads.sourceforge.net/project/dragonos-focal/DragonOS_Resolute_R2.2.iso
-DRAGONOS_X64_SUM=https://downloads.sourceforge.net/project/dragonos-focal/DragonOS_Resolute_R2.2.iso.sha256
+DRAGONOS_X64_URL=https://downloads.sourceforge.net/project/dragonos-focal/DragonOS_Resolute_R3.iso
+DRAGONOS_X64_SUM=https://downloads.sourceforge.net/project/dragonos-focal/DragonOS_Resolute_R3.iso.sha256
 DRAGONOS_X64_SUM_TYPE=sha256
 
 
@@ -180,8 +180,8 @@ FEDORA_SL_X64_SUM_TYPE=sha256
 
 
 FINNIX_X64=finnix-x64
-FINNIX_X64_URL=https://www.finnix.org/releases/current/finnix-251.iso
-FINNIX_X64_SUM=https://www.finnix.org/releases/current/finnix-251.iso.gpg
+FINNIX_X64_URL=https://www.finnix.org/releases/current/finnix-252.iso
+FINNIX_X64_SUM=https://www.finnix.org/releases/current/finnix-252.iso.gpg
 FINNIX_X64_SUM_TYPE=gpg
 
 
@@ -192,7 +192,7 @@ GPARTED_X64=gparted-x64
 
 
 KALI_X64=kali-x64
-KALI_X64_URL=https://cdimage.kali.org/current/kali-linux-2026.3-live-amd64.iso.torrent
+KALI_X64_URL=https://cdimage.kali.org/current/kali-linux-2026.4-live-amd64.iso.torrent
 KALI_X64_SUM=https://cdimage.kali.org/current/SHA256SUMS
 KALI_X64_SUM_TYPE=sha256
 
@@ -210,8 +210,8 @@ KNOPPIX_X86_EXTRA_INITRD_URL=https://github.com/beta-tester/RPi-PXE-Server/files
 
 
 MINT_X64=mint-x64
-MINT_X64_URL=https://mirrors.edge.kernel.org/linuxmint/stable/22.3/linuxmint-22.3-cinnamon-64bit.iso
-MINT_X64_SUM=https://mirrors.edge.kernel.org/linuxmint/stable/22.3/sha256sum.txt
+MINT_X64_URL=https://mirrors.edge.kernel.org/linuxmint/stable/27/linuxmint-27-cinnamon-64bit.iso
+MINT_X64_SUM=https://mirrors.edge.kernel.org/linuxmint/stable/27/sha256sum.txt
 MINT_X64_SUM_TYPE=sha256
 
 
@@ -257,12 +257,12 @@ RESCUEZILLA_X64_SUM_TYPE=sha256
 
 
 SYSTEMRESCUE_X64=systemrescue-x64
-SYSTEMRESCUE_X64_URL=https://downloads.sourceforge.net/project/systemrescuecd/sysresccd-x86/13.03/systemrescue-13.03-amd64.iso
+SYSTEMRESCUE_X64_URL=https://downloads.sourceforge.net/project/systemrescuecd/sysresccd-x86/13.04/systemrescue-13.04-amd64.iso
 
 
 TAILS_X64=tails-x64
-TAILS_X64_URL=https://download.tails.net/tails/stable/tails-amd64-7.18/tails-amd64-7.18.iso
-TAILS_X64_SUM=https://download.tails.net/tails/stable/tails-amd64-7.18/tails-amd64-7.18.iso.sig
+TAILS_X64_URL=https://download.tails.net/tails/stable/tails-amd64-7.19.1/tails-amd64-7.19.1.iso
+TAILS_X64_SUM=https://download.tails.net/tails/stable/tails-amd64-7.19.1/tails-amd64-7.19.1.iso.sig
 TAILS_X64_SUM_TYPE=pgp
 
 
